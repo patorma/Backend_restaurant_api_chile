@@ -8,7 +8,7 @@ import java.time.LocalDateTime;
 public class ReservationResponseDTO {
 
     private Long id;
-    private String restaurantName;
+    private String nombreRestaurant;
     private LocalDateTime reservationDate;
     private int numberOfPeople;
     private String status;

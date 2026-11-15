@@ -59,7 +59,7 @@ public class ReservationService {
         reservation.setRestaurant(restaurant);
         reservation.setClient(user);
         reservation.setStatus(ReservationStatus.PENDING);
-        reservation.calculateTotalAmount();
+        reservation.calculateTotalAmount(); // calcular monto a pagar
         //reservationRepositor recibe informacion de la entidad
         reservation = reservationRepository.save(reservation);
 

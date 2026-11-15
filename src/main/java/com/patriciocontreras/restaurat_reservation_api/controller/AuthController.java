@@ -19,7 +19,7 @@ import org.springframework.web.bind.annotation.RestController;
 @RequestMapping("/auth")
 public class AuthController {
 
-    private UserService userService;
+    private final UserService userService;
     @PostMapping("/sign-in")
     public ResponseEntity<AuthResponseDTO> signIn(@RequestBody AuthRequestDTO authRequest) {
         AuthResponseDTO authResponse = userService.signIn(authRequest);
