@@ -16,7 +16,7 @@ import java.security.Key;
 import java.util.Collections;
 import java.util.Date;
 import java.util.List;
-
+// la responsabilidad de esta clasdse es proveer el token
 @Component
 public class TokenProvider {
 
@@ -50,7 +50,7 @@ todas sus dependencias
                 .build();
     }
 
-//Generar tokens JWT:
+//Generar tokens JWT y aqui se crea el token:
     // Al autenticar a un usuario, el TokenProvider crea un token JWT que incluye
     // información sobre el usuario, como su nombre y rol.
     // Este token se utiliza para identificar y autenticar al usuario en solicitudes
@@ -73,10 +73,12 @@ todas sus dependencias
                 .compact();
     }
 
+
     // Obtener autenticación:
     // Extrae la información del token JWT, como el nombre de usuario y el rol,
     // y crea un objeto de autenticación que se utiliza para verificar
     // los permisos del usuario en la aplicación.
+    // osea se obtiene informacion del usuario que inicio sesion a traves del token
     public Authentication getAuthentication(String token) {
         Claims claims = jwtParser.parseClaimsJws(token).getBody();
 

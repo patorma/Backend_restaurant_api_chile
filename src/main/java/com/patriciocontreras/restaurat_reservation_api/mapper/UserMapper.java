@@ -17,7 +17,7 @@ public class UserMapper {
     public User toUser(SignupRequestDTO signupRequestDTO) {
         return modelMapper.map(signupRequestDTO, User.class);
     }
-//quede aca ver exoplicacion
+
     public UserProfileResponseDTO toUserProfileResponseDTO(User user) {
         return modelMapper.map(user, UserProfileResponseDTO.class);
     }

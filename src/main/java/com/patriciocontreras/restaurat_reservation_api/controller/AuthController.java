@@ -20,12 +20,15 @@ import org.springframework.web.bind.annotation.RestController;
 public class AuthController {
 
     private final UserService userService;
+
+    //inicio de sesión
     @PostMapping("/sign-in")
     public ResponseEntity<AuthResponseDTO> signIn(@RequestBody AuthRequestDTO authRequest) {
         AuthResponseDTO authResponse = userService.signIn(authRequest);
         return new ResponseEntity<>(authResponse, HttpStatus.OK);
     }
 
+    //registrp de usuario
     @PostMapping("/sign-up")
     public ResponseEntity<UserProfileResponseDTO> register(@RequestBody @Validated SignupRequestDTO signupRequestDTO) {
         UserProfileResponseDTO userProfileResponseDTO = userService.signup(signupRequestDTO);

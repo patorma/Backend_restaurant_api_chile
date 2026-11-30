@@ -10,7 +10,7 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 @Table(name = "users")
 public class User {
-
+//representa al cliente
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;

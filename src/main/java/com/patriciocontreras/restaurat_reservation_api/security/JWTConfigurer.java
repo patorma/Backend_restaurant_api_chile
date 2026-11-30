@@ -10,7 +10,7 @@ import org.springframework.security.web.authentication.UsernamePasswordAuthentic
 //La clase JWTConfigurer integra el filtro JWTFilter en el ciclo de seguridad de Spring Security.
 // Esto garantiza que las solicitudes HTTP sean autenticadas usando tokens JWT antes de ser procesadas, proporcionando
 // una capa de seguridad adicional para proteger los recursos de la aplicación.
-
+//se levanta el filter  antes de hacer incio de sesion se verifica que el tokene s corrcto
 //// Permite agregar filtros personalizados a la seguridad de la aplicación
 @RequiredArgsConstructor
 public class JWTConfigurer extends SecurityConfigurerAdapter<DefaultSecurityFilterChain, HttpSecurity> {

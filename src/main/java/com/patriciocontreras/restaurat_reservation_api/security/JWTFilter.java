@@ -13,6 +13,12 @@ import org.springframework.util.StringUtils;
 import org.springframework.web.filter.GenericFilterBean;
 
 import java.io.IOException;
+//su proposito es capturar el request que va a venir  del frontend
+//catura ese request . Antes que el requet llegue al API los recurso de la API
+//PRIMERO SE FILTRA LA INFORMACION SE VALIDA QUE UN USUARIO TENGA LAS CREDENCIALES CORRECTAS
+//Y SI EL TOKEN ES CORRECTO
+/****************************************************/
+
 
 /*Este filtro es importante para manejar
  * la seguridad de la aplicación,

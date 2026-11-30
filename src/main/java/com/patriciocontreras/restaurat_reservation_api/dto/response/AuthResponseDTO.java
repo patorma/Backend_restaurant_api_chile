@@ -6,8 +6,8 @@ import lombok.Data;
  * inicio de sesion exitoso*/
 @Data
 public class AuthResponseDTO {
-    private String token;
+    private String token;//muestra el token y la firm a del usuario
 
-    //muestra la informacion del user que se implemento antes
+    //muestra la informacion del usuario que esta iniciando sesion
     private UserProfileResponseDTO user;
 }

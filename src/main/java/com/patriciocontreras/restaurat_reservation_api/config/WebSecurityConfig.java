@@ -16,7 +16,8 @@ import org.springframework.security.web.SecurityFilterChain;
 @RequiredArgsConstructor
 @Configuration
 public class WebSecurityConfig {
-
+// el proposito de esta clase es tomar el TopkenProvider
+    // t ejecutar una cadena de filtros
     private final TokenProvider tokenProvider;
 
     // Define la configuración de seguridad para la aplicación.
