@@ -52,7 +52,7 @@ public class Reservation {
 
     //valor calculado para guardar en base de datos
     @Column(name = "total_amount",nullable = false)
-    private int totalAmount;
+    private Double totalAmount;
 
     //calcular monto a pagar
     //número de persona que se esta generando la

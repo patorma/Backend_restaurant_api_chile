@@ -25,7 +25,7 @@ public class Restaurant {
     private String numeroTelefono;
 
     @Column(name = "precio_por_persona",nullable = false)
-    private int precioPorPersona;
+    private double precioPorPersona;
 
     @Column(name = "capacidad",nullable = false)
     private int capacidad;

@@ -79,7 +79,7 @@ public class PaypalService {
 
         Amount amount = new Amount();
         amount.setCurrencyCode("USD");
-        amount.setValue(Integer.toString(reservation.getTotalAmount()));
+        amount.setValue(reservation.getTotalAmount().toString());
 
         PurchaseUnit purchaseUnit = new PurchaseUnit();
         purchaseUnit.setReferenceId(reservation.getId().toString());
@@ -89,7 +89,7 @@ public class PaypalService {
 
         ApplicationContext applicationContext = ApplicationContext
                 .builder()
-                .brandName("EDteamReserve")//nombre de la aplicacion que se genera
+                .brandName("RestaurantReserveChile")//nombre de la aplicacion que se genera
                 .returnURL(returnUrl)
                 .cancelURL(cancelUrl)
                 .build();

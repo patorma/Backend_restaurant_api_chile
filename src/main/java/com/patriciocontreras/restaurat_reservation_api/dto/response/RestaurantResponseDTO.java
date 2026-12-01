@@ -11,6 +11,6 @@ public class RestaurantResponseDTO {
     private String direccion;
     private String numeroTelefono;
     private String comunaNombre;
-    private int precioPorPersona;
+    private double precioPorPersona;
     private int capacidad;
 }

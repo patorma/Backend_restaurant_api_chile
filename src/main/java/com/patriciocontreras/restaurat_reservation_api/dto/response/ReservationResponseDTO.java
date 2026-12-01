@@ -13,5 +13,5 @@ public class ReservationResponseDTO {
     private int numberOfPeople;
     private String status;
     private String additionalInfo;
-    private int totalAmount;
+    private double totalAmount;
 }
