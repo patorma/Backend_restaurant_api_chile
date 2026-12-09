@@ -10,7 +10,7 @@
     </parent>
     <groupId>com.patriciocontreras</groupId>
     <artifactId>restaurat_reservation_api_chile</artifactId>
-    <version>0.0.1-SNAPSHOT</version>
+    <version>0.0.1</version>
     <name>restaurat_reservation_api_chile</name>
     <description>restaurat_reservation_api_chile</description>
     <url/>
